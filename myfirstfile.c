@@ -1,4 +1,4 @@
-int main
+int main(void)
 {
-print("hello world\n");
+       printf("Hello World\n");
 }
